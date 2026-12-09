@@ -1,0 +1,5 @@
+{
+  "name": "nuxt-architecture-examples",
+  "private": true,
+  "workspaces": ["folder-structure/*/*"]
+}

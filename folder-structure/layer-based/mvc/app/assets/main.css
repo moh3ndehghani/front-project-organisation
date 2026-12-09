@@ -1,0 +1,31 @@
+@import "tailwindcss";
+
+@theme {
+  --color-background: #f7f8fc;
+  --color-foreground: #18203a;
+  --color-card: #ffffff;
+  --color-card-foreground: #18203a;
+  --color-border: #e2e6ef;
+  --color-primary: #4c3ab7;
+  --color-primary-foreground: #ffffff;
+  --color-muted: #edf0f7;
+  --color-muted-foreground: #525d75;
+  --color-accent: #eeeaff;
+  --color-accent-foreground: #4936a8;
+  --color-ring: #7261d4;
+  --color-destructive: #b62644;
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+}
+
+@layer base {
+  body { @apply bg-background font-sans text-foreground antialiased; }
+  button:not(:disabled) { cursor: pointer; }
+}
+
+@utility content-width {
+  @apply mx-auto w-full max-w-6xl px-4 sm:px-7;
+}
+
+@utility card-grid {
+  @apply grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3;
+}

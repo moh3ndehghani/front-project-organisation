@@ -1,0 +1,27 @@
+import { defineStore } from "pinia";
+import type { UserInfo } from "~~/shared/models/contracts";
+import { fetchUserInfo } from "~/services/auth-api";
+import { httpStatus } from "~/lib/http-error";
+
+export const useSession = defineStore("session", () => {
+  const user = ref<UserInfo | null>(null);
+  const checked = ref(false);
+
+  async function load(request: typeof $fetch = $fetch) {
+    try {
+      user.value = await fetchUserInfo(request);
+    } catch (error) {
+      if (httpStatus(error) !== 401) throw error;
+      user.value = null;
+    }
+    checked.value = true;
+    return user.value;
+  }
+
+  function clear() {
+    user.value = null;
+    checked.value = true;
+  }
+
+  return { user, checked, load, clear };
+});

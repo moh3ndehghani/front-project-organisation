@@ -1,0 +1,132 @@
+{
+  "account": {
+    "name": "Jordan Lee",
+    "email": "demo@example.com",
+    "role": "School coordinator",
+    "password": "demo-students"
+  },
+  "classes": [
+    {
+      "id": "design",
+      "name": "Design Studio"
+    },
+    {
+      "id": "computing",
+      "name": "Computer Science"
+    },
+    {
+      "id": "research",
+      "name": "Social Research"
+    }
+  ],
+  "students": [
+    {
+      "id": "aisha-rahman",
+      "name": "Aisha Rahman",
+      "email": "aisha.rahman@example.com",
+      "classId": "computing"
+    },
+    {
+      "id": "amara-okafor",
+      "name": "Amara Okafor",
+      "email": "amara.okafor@example.com",
+      "classId": "design"
+    },
+    {
+      "id": "avery-patel",
+      "name": "Avery Patel",
+      "email": "avery.patel@example.com",
+      "classId": "research"
+    },
+    {
+      "id": "benjamin-park",
+      "name": "Benjamin Park",
+      "email": "benjamin.park@example.com",
+      "classId": "computing"
+    },
+    {
+      "id": "clara-jensen",
+      "name": "Clara Jensen",
+      "email": "clara.jensen@example.com",
+      "classId": "computing"
+    },
+    {
+      "id": "daniel-kim",
+      "name": "Daniel Kim",
+      "email": "daniel.kim@example.com",
+      "classId": "research"
+    },
+    {
+      "id": "elena-garcia",
+      "name": "Elena García",
+      "email": "elena.garcia@example.com",
+      "classId": "research"
+    },
+    {
+      "id": "elliot-chen",
+      "name": "Elliot Chen",
+      "email": "elliot.chen@example.com",
+      "classId": "design"
+    },
+    {
+      "id": "finn-murphy",
+      "name": "Finn Murphy",
+      "email": "finn.murphy@example.com",
+      "classId": "research"
+    },
+    {
+      "id": "harper-brooks",
+      "name": "Harper Brooks",
+      "email": "harper.brooks@example.com",
+      "classId": "design"
+    },
+    {
+      "id": "isabel-flores",
+      "name": "Isabel Flores",
+      "email": "isabel.flores@example.com",
+      "classId": "design"
+    },
+    {
+      "id": "kai-nakamura",
+      "name": "Kai Nakamura",
+      "email": "kai.nakamura@example.com",
+      "classId": "design"
+    },
+    {
+      "id": "leila-haddad",
+      "name": "Leila Haddad",
+      "email": "leila.haddad@example.com",
+      "classId": "research"
+    },
+    {
+      "id": "luca-rossi",
+      "name": "Luca Rossi",
+      "email": "luca.rossi@example.com",
+      "classId": "computing"
+    },
+    {
+      "id": "maya-singh",
+      "name": "Maya Singh",
+      "email": "maya.singh@example.com",
+      "classId": "computing"
+    },
+    {
+      "id": "noah-williams",
+      "name": "Noah Williams",
+      "email": "noah.williams@example.com",
+      "classId": "computing"
+    },
+    {
+      "id": "sofia-costa",
+      "name": "Sofia Costa",
+      "email": "sofia.costa@example.com",
+      "classId": "research"
+    },
+    {
+      "id": "zoe-bennett",
+      "name": "Zoe Bennett",
+      "email": "zoe.bennett@example.com",
+      "classId": "design"
+    }
+  ]
+}
