@@ -1,8 +1,8 @@
 <script setup lang="ts">
 import { GraduationCap, LogOut } from '@lucide/vue'
-import Avatar from '~/components/ui/Avatar.vue'
-import Button from '~/components/ui/Button.vue'
-import type { UserInfo } from '~~/shared/models/contracts'
+import Avatar from '~/shared/components/Avatar.vue'
+import Button from '~/shared/components/Button.vue'
+import type { UserInfo } from '~/models/auth/auth.model'
 
 defineProps<{ user: UserInfo | null; initials: string; signingOut: boolean; error: string }>()
 const emit = defineEmits<{ signOut: [] }>()

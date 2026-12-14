@@ -23,6 +23,8 @@ In each MVC example, Nuxt pages mount screen controllers such as `DirectoryContr
 
 Layer-based apps keep the Pinia session store in `app/stores/`. Each feature in the feature-based and Feature-Sliced apps owns a `stores/` directory. In Feature-Sliced apps, the session store lives in `entities/session/stores/` so sign-in, route middleware, and the main layout can share the authenticated user. The sign-in and manage-student features own their respective request state.
 
+Models live with their owners. Feature-based apps keep auth and student types in their feature’s `model/` folder. Feature-Sliced apps keep them in the session and student entities. Layer-based apps group them under `app/models/auth/` and `app/models/students/`. Reserve `app/shared/models/` for models owned jointly by independent features. Reusable UI and helpers live in `app/shared/components/` and `app/shared/lib/`.
+
 ## Try the flow
 
 1. Sign in. The mock login endpoint sets a session cookie, then the app requests `GET /info` and stores your profile in Pinia.

@@ -1,4 +1,4 @@
-import type { Student } from "#shared/contracts";
+import type { Student } from "~/entities/student/model/student.model";
 
 export type StudentDialog =
   | { kind: "add" }

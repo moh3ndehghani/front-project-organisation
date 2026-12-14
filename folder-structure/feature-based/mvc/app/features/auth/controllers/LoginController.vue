@@ -1,9 +1,9 @@
 <script setup lang="ts">
-import type { Credentials } from '#shared/contracts'
-import LoginView from '~/features/auth/ui/LoginView.vue'
+import type { Credentials } from '~/features/auth/model/auth.model'
+import LoginView from '~/features/auth/components/LoginView.vue'
 import { useSession } from '~/features/auth/stores/session'
 import { signIn } from '~/features/auth/api/auth-api'
-import { errorMessage } from '~/lib/http-error'
+import { errorMessage } from '~/shared/lib/http-error'
 
 const route = useRoute()
 const session = useSession()

@@ -1,14 +1,15 @@
 <script setup lang="ts">
+import SharedText from '~/shared/components/text.vue'
 import { Plus, Search, Users } from '@lucide/vue'
-import Button from '~/shared/ui/Button.vue'
-import Card from '~/shared/ui/Card.vue'
-import Input from '~/shared/ui/Input.vue'
-import Pagination from '~/shared/ui/Pagination.vue'
-import Select from '~/shared/ui/Select.vue'
+import Button from '~/shared/components/Button.vue'
+import Card from '~/shared/components/Card.vue'
+import Input from '~/shared/components/Input.vue'
+import Pagination from '~/shared/components/Pagination.vue'
+import Select from '~/shared/components/Select.vue'
 import StudentCard from '~/entities/student/ui/StudentCard.vue'
 import StudentActions from '~/features/manage-student/ui/StudentActions.vue'
 
-import type { Student } from '#shared/contracts'
+import type { Student } from '~/entities/student/model/student.model'
 
 defineProps<{
   studentCount: number
@@ -42,7 +43,7 @@ const emit = defineEmits<{
   <div class="flex flex-wrap items-end justify-between gap-4">
     <div>
       <h1 class="text-4xl font-bold tracking-tight sm:text-5xl">Students</h1>
-      <p class="mt-2 text-sm text-muted-foreground">{{ studentCount }} students in the directory</p>
+      <SharedText class="mt-2">{{ studentCount }} students in the directory</SharedText>
     </div>
     <Button type="button" :disabled="!canAdd" @click="emit('add')"><Plus aria-hidden="true" /> Add student</Button>
   </div>

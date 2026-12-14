@@ -1,12 +1,14 @@
 <script setup lang="ts">
-import type { SchoolClass, Student } from '~~/shared/models/contracts'
-import Button from '~/components/ui/Button.vue'
-import Dialog from '~/components/ui/Dialog.vue'
-import Input from '~/components/ui/Input.vue'
-import Label from '~/components/ui/Label.vue'
-import Select from '~/components/ui/Select.vue'
-import { saveStudent } from '~/model/students/student-actions'
-import { errorMessage } from '~/lib/http-error'
+import SharedText from '~/shared/components/text.vue'
+import type { SchoolClass } from '~/models/students/school-class.model'
+import type { Student } from '~/models/students/student.model'
+import Button from '~/shared/components/Button.vue'
+import Dialog from '~/shared/components/Dialog.vue'
+import Input from '~/shared/components/Input.vue'
+import Label from '~/shared/components/Label.vue'
+import Select from '~/shared/components/Select.vue'
+import { saveStudent } from '~/models/students/student-actions'
+import { errorMessage } from '~/shared/lib/http-error'
 
 const props = defineProps<{ classes: SchoolClass[]; student?: Student }>()
 const emit = defineEmits<{ saved: [student: Student] }>()
@@ -67,7 +69,7 @@ async function submit() {
         <Label :for="`${id}-class`">Class</Label>
         <Select :id="`${id}-class`" v-model="classId" :options="options" placeholder="Select a class" />
       </div>
-      <p v-if="error" role="alert" class="text-sm text-destructive">{{ error }}</p>
+      <SharedText v-if="error" role="alert" tone="error">{{ error }}</SharedText>
       <div class="mt-2 flex justify-end gap-2">
         <Button type="button" variant="outline" :disabled="busy" @click="open = false">Cancel</Button>
         <Button type="submit" :disabled="busy">{{ busy ? 'Saving…' : student ? 'Save changes' : 'Add student' }}</Button>

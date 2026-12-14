@@ -1,12 +1,13 @@
 <script setup lang="ts">
 import { Pencil, Trash2 } from '@lucide/vue'
 import { AlertDialogCancel } from 'reka-ui'
-import type { SchoolClass, Student } from '~~/shared/models/contracts'
-import Button from '~/components/ui/Button.vue'
-import AlertDialog from '~/components/ui/AlertDialog.vue'
+import type { SchoolClass } from '~/models/students/school-class.model'
+import type { Student } from '~/models/students/student.model'
+import Button from '~/shared/components/Button.vue'
+import AlertDialog from '~/shared/components/AlertDialog.vue'
 import StudentEditor from '~/views/students/components/StudentEditor.vue'
-import { deleteStudent } from '~/model/students/student-actions'
-import { errorMessage } from '~/lib/http-error'
+import { deleteStudent } from '~/models/students/student-actions'
+import { errorMessage } from '~/shared/lib/http-error'
 
 const props = defineProps<{ student: Student; classes: SchoolClass[] }>()
 const emit = defineEmits<{ changed: [] }>()

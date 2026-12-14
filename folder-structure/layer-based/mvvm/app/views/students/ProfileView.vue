@@ -1,9 +1,9 @@
 <script setup lang="ts">
 import { ArrowLeft, Mail } from '@lucide/vue'
-import Avatar from '~/components/ui/Avatar.vue'
-import Badge from '~/components/ui/Badge.vue'
-import Button from '~/components/ui/Button.vue'
-import Card from '~/components/ui/Card.vue'
+import Avatar from '~/shared/components/Avatar.vue'
+import Badge from '~/shared/components/Badge.vue'
+import Button from '~/shared/components/Button.vue'
+import Card from '~/shared/components/Card.vue'
 import StudentCard from '~/views/students/components/StudentCard.vue'
 import StudentActions from '~/views/students/components/StudentActions.vue'
 

@@ -1,8 +1,8 @@
 <script setup lang="ts">
 import { className, filterStudents, pageSize } from '~/features/students/model/student'
 import { fetchDirectory } from '~/features/students/api/student-api'
-import DirectoryView from '~/features/students/ui/DirectoryView.vue'
-import StudentDialogs from '~/features/students/ui/StudentDialogs.vue'
+import DirectoryView from '~/features/students/components/DirectoryView.vue'
+import StudentDialogs from '~/features/students/components/StudentDialogs.vue'
 import { useStudentMutations } from './useStudentMutations'
 
 const request = useRequestFetch()

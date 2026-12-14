@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { Pencil, Trash2 } from '@lucide/vue'
-import type { Student } from '~~/shared/models/contracts'
-import Button from '~/components/ui/Button.vue'
+import type { Student } from '~/models/students/student.model'
+import Button from '~/shared/components/Button.vue'
 
 defineProps<{ student: Student }>()
 const emit = defineEmits<{ edit: []; remove: [] }>()

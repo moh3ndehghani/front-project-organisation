@@ -1,5 +1,5 @@
 import { defineStore } from 'pinia'
-import type { UserInfo } from '#shared/contracts'
+import type { UserInfo } from '~/entities/session/model/auth.model'
 import { fetchUserInfo } from '~/entities/session/api/auth-api'
 import { httpStatus } from '~/shared/lib/http-error'
 

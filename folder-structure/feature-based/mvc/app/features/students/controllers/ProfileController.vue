@@ -1,9 +1,9 @@
 <script setup lang="ts">
-import { httpStatus } from '~/lib/http-error'
+import { httpStatus } from '~/shared/lib/http-error'
 import { className } from '~/features/students/model/student'
 import { fetchStudent } from '~/features/students/api/student-api'
-import ProfileView from '~/features/students/ui/ProfileView.vue'
-import StudentDialogs from '~/features/students/ui/StudentDialogs.vue'
+import ProfileView from '~/features/students/components/ProfileView.vue'
+import StudentDialogs from '~/features/students/components/StudentDialogs.vue'
 import { useStudentMutations } from './useStudentMutations'
 
 const id = String(useRoute().params.id)

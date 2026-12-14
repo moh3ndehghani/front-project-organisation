@@ -1,4 +1,4 @@
-import type { Credentials, UserInfo } from "~~/shared/models/contracts";
+import type { Credentials, UserInfo } from "~/models/auth/auth.model";
 
 export function signIn(credentials: Credentials) {
   return $fetch("/api/login", { method: "POST", body: credentials });

@@ -1,6 +1,6 @@
 import { fetchStudent } from '~/services/student-api'
 import { className, initials } from '~/models/students/student'
-import { httpStatus } from '~/lib/http-error'
+import { httpStatus } from '~/shared/lib/http-error'
 
 export async function useProfile() {
   const route = useRoute()

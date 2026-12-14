@@ -1,4 +1,4 @@
-import type { Credentials } from '#shared/contracts'
+import type { Credentials } from './auth.model'
 import { signIn } from '~/features/auth/api/auth-api'
 import { useSession } from '~/features/auth/stores/session'
 

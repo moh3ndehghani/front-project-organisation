@@ -1,10 +1,10 @@
 <script setup lang="ts">
 import { ArrowUpRight, Mail } from '@lucide/vue'
-import type { Student } from '~~/shared/models/contracts'
+import type { Student } from '~/models/students/student.model'
 import { initials } from '~/models/students/student'
-import Avatar from '~/components/ui/Avatar.vue'
-import Badge from '~/components/ui/Badge.vue'
-import Card from '~/components/ui/Card.vue'
+import Avatar from '~/shared/components/Avatar.vue'
+import Badge from '~/shared/components/Badge.vue'
+import Card from '~/shared/components/Card.vue'
 
 defineProps<{ student: Student; className: string }>()
 </script>

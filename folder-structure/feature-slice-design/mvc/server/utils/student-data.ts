@@ -1,7 +1,7 @@
 import { randomUUID } from 'node:crypto'
 import { mkdir, readFile, rename, writeFile } from 'node:fs/promises'
 import { dirname, resolve } from 'node:path'
-import type { Student, StudentInput } from '#shared/contracts'
+import type { Student, StudentInput } from '~~/app/entities/student/model/student.model'
 import seed from '../mock/db.json'
 
 export const schoolClasses = seed.classes

@@ -1,7 +1,7 @@
 import { defineStore } from "pinia";
-import type { UserInfo } from "~~/shared/models/contracts";
+import type { UserInfo } from "~/models/auth/auth.model";
 import { fetchUserInfo } from "~/services/auth-api";
-import { httpStatus } from "~/lib/http-error";
+import { httpStatus } from "~/shared/lib/http-error";
 
 export const useSession = defineStore("session", () => {
   const user = ref<UserInfo | null>(null);

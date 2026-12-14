@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import MainLayoutView from '~/features/auth/ui/MainLayoutView.vue'
+import MainLayoutView from '~/features/auth/components/MainLayoutView.vue'
 import { useSession } from '~/features/auth/stores/session'
 import { signOut } from '~/features/auth/api/auth-api'
 

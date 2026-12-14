@@ -1,8 +1,8 @@
-import type { StudentInput } from "#shared/contracts";
-import { errorMessage } from "~/lib/http-error";
+import type { StudentInput } from "~/features/students/model/student.model";
+import { errorMessage } from "~/shared/lib/http-error";
 import { storeToRefs } from "pinia";
 import { useStudentsStore } from "~/features/students/stores/students";
-import type { StudentDialog } from "~/features/students/ui/student-dialog";
+import type { StudentDialog } from "~/features/students/components/student-dialog";
 
 export function useStudentMutations(
   onChanged: (kind: StudentDialog["kind"]) => Promise<void>,

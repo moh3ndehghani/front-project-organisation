@@ -1,8 +1,9 @@
 <script setup lang="ts">
 import { AlertDialogCancel } from 'reka-ui'
-import type { SchoolClass, StudentInput } from '~~/shared/models/contracts'
-import AlertDialog from '~/components/ui/AlertDialog.vue'
-import Button from '~/components/ui/Button.vue'
+import type { SchoolClass } from '~/models/students/school-class.model'
+import type { StudentInput } from '~/models/students/student.model'
+import AlertDialog from '~/shared/components/AlertDialog.vue'
+import Button from '~/shared/components/Button.vue'
 import StudentEditor from './StudentEditor.vue'
 import type { StudentDialog } from './student-dialog'
 

@@ -1,12 +1,13 @@
 <script setup lang="ts">
+import SharedText from '~/shared/components/text.vue'
 import { ArrowRight } from '@lucide/vue'
-import Button from '~/components/ui/Button.vue'
-import Card from '~/components/ui/Card.vue'
-import Input from '~/components/ui/Input.vue'
-import Label from '~/components/ui/Label.vue'
+import Button from '~/shared/components/Button.vue'
+import Card from '~/shared/components/Card.vue'
+import Input from '~/shared/components/Input.vue'
+import Label from '~/shared/components/Label.vue'
 
 
-import type { Credentials } from '~~/shared/models/contracts'
+import type { Credentials } from '~/models/auth/auth.model'
 
 defineProps<{ busy: boolean; error: string }>()
 const emit = defineEmits<{ submit: [credentials: Credentials] }>()
@@ -26,7 +27,7 @@ const password = ref('')
         <Label for="login-password">Password</Label>
         <Input id="login-password" v-model="password" type="password" autocomplete="current-password" required />
       </div>
-      <p v-if="error" role="alert" class="text-sm text-destructive">{{ error }}</p>
+      <SharedText v-if="error" role="alert" tone="error">{{ error }}</SharedText>
       <Button type="submit" class="mt-1 w-full" :disabled="busy">
         {{ busy ? 'Signing in…' : 'Sign in' }} <ArrowRight aria-hidden="true" />
       </Button>

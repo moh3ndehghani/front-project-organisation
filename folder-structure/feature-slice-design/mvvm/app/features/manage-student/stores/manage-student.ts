@@ -1,5 +1,5 @@
 import { defineStore } from 'pinia'
-import type { Student, StudentInput } from '#shared/contracts'
+import type { Student, StudentInput } from '~/entities/student/model/student.model'
 import { createStudent, editStudent, removeStudent } from '~/entities/student/api/student-api'
 
 export const useManageStudentStore = defineStore('manage-student', () => {

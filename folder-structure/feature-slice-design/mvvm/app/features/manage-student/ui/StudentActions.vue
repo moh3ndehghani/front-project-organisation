@@ -1,9 +1,10 @@
 <script setup lang="ts">
 import { Pencil, Trash2 } from '@lucide/vue'
 import { AlertDialogCancel } from 'reka-ui'
-import type { SchoolClass, Student } from '#shared/contracts'
-import Button from '~/shared/ui/Button.vue'
-import AlertDialog from '~/shared/ui/AlertDialog.vue'
+import type { SchoolClass } from '~/entities/student/model/school-class.model'
+import type { Student } from '~/entities/student/model/student.model'
+import Button from '~/shared/components/Button.vue'
+import AlertDialog from '~/shared/components/AlertDialog.vue'
 import StudentEditor from '~/features/manage-student/ui/StudentEditor.vue'
 import { storeToRefs } from 'pinia'
 import { useManageStudentStore } from '~/features/manage-student/stores/manage-student'

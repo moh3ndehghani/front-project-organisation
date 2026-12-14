@@ -10,8 +10,8 @@
     "prefix": ""
   },
   "aliases": {
-    "components": "~/shared",
-    "utils": "~/shared/ui/utils",
-    "ui": "~/shared/ui"
+    "components": "~/shared/components",
+    "utils": "~/shared/lib/cn",
+    "ui": "~/shared/components"
   }
 }

@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import LoginView from '~/features/auth/ui/LoginView.vue'
+import LoginView from '~/features/auth/components/LoginView.vue'
 
 definePageMeta({ layout: 'auth' })
 </script>

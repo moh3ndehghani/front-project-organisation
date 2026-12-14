@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { GraduationCap, LogOut } from '@lucide/vue'
-import Avatar from '~/shared/ui/Avatar.vue'
-import Button from '~/shared/ui/Button.vue'
+import Avatar from '~/shared/components/Avatar.vue'
+import Button from '~/shared/components/Button.vue'
 import { useSession } from '~/entities/session/stores/session'
 import { signOut } from '~/entities/session/api/auth-api'
 

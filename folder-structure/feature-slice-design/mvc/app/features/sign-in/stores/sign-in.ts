@@ -1,5 +1,5 @@
 import { defineStore } from 'pinia'
-import type { Credentials } from '#shared/contracts'
+import type { Credentials } from '~/entities/session/model/auth.model'
 import { signIn } from '~/entities/session/api/auth-api'
 import { useSession } from '~/entities/session/stores/session'
 

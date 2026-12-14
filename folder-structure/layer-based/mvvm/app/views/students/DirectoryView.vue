@@ -1,10 +1,11 @@
 <script setup lang="ts">
+import SharedText from '~/shared/components/text.vue'
 import { Plus, Search, Users } from '@lucide/vue'
-import Button from '~/components/ui/Button.vue'
-import Card from '~/components/ui/Card.vue'
-import Input from '~/components/ui/Input.vue'
-import Pagination from '~/components/ui/Pagination.vue'
-import Select from '~/components/ui/Select.vue'
+import Button from '~/shared/components/Button.vue'
+import Card from '~/shared/components/Card.vue'
+import Input from '~/shared/components/Input.vue'
+import Pagination from '~/shared/components/Pagination.vue'
+import Select from '~/shared/components/Select.vue'
 import StudentCard from '~/views/students/components/StudentCard.vue'
 import StudentActions from '~/views/students/components/StudentActions.vue'
 import StudentEditor from '~/views/students/components/StudentEditor.vue'
@@ -18,7 +19,7 @@ const { data, error, refresh, classes, search, classId, page, adding, filterOpti
   <div class="flex flex-wrap items-end justify-between gap-4">
     <div>
       <h1 class="text-4xl font-bold tracking-tight sm:text-5xl">Students</h1>
-      <p class="mt-2 text-sm text-muted-foreground">{{ data?.students.length ?? 0 }} students in the directory</p>
+      <SharedText class="mt-2">{{ data?.students.length ?? 0 }} students in the directory</SharedText>
     </div>
     <Button type="button" :disabled="!data" @click="adding = true"><Plus aria-hidden="true" /> Add student</Button>
   </div>

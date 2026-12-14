@@ -1,4 +1,4 @@
-import type { StudentInput } from "#shared/contracts";
+import type { StudentInput } from "~/entities/student/model/student.model";
 import { errorMessage } from "~/shared/lib/http-error";
 import { storeToRefs } from "pinia";
 import { useManageStudentStore } from "~/features/manage-student/stores/manage-student";

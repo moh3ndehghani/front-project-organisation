@@ -1,9 +1,4 @@
-import type {
-  Student,
-  StudentDirectory,
-  StudentInput,
-  StudentProfile,
-} from "~~/shared/models/contracts";
+import type { Student, StudentDirectory, StudentInput, StudentProfile } from "~/models/students/student.model";
 
 export function fetchDirectory(request: typeof $fetch) {
   return request<StudentDirectory>("/api/students");

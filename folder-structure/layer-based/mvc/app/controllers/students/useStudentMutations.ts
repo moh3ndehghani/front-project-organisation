@@ -1,5 +1,5 @@
-import type { StudentInput } from "~~/shared/models/contracts";
-import { errorMessage } from "~/lib/http-error";
+import type { StudentInput } from "~/models/students/student.model";
+import { errorMessage } from "~/shared/lib/http-error";
 import {
   createStudent,
   editStudent,

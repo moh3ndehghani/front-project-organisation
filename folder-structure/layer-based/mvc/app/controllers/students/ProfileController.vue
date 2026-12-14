@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { httpStatus } from '~/lib/http-error'
+import { httpStatus } from '~/shared/lib/http-error'
 import { className } from '~/models/students/student'
 import { fetchStudent } from '~/services/student-api'
 import ProfileView from '~/views/students/ProfileView.vue'

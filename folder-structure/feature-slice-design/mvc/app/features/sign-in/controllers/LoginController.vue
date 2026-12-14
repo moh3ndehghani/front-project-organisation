@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import type { Credentials } from '#shared/contracts'
+import type { Credentials } from '~/entities/session/model/auth.model'
 import LoginView from '~/features/sign-in/ui/LoginView.vue'
 import { useSignInStore } from '~/features/sign-in/stores/sign-in'
 import { errorMessage } from '~/shared/lib/http-error'

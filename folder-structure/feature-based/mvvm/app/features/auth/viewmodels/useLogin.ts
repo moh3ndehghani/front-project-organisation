@@ -1,6 +1,6 @@
 import { authenticate } from '~/features/auth/model/login'
 import { useSession } from '~/features/auth/stores/session'
-import { errorMessage } from '~/lib/http-error'
+import { errorMessage } from '~/shared/lib/http-error'
 
 export function useLogin() {
   const route = useRoute()

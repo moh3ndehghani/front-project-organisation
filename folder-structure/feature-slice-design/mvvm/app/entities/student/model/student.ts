@@ -1,4 +1,5 @@
-import type { SchoolClass, Student } from '#shared/contracts'
+import type { SchoolClass } from './school-class.model'
+import type { Student } from './student.model'
 
 export const pageSize = 6
 

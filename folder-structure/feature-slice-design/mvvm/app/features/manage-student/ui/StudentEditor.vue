@@ -1,10 +1,12 @@
 <script setup lang="ts">
-import type { SchoolClass, Student } from '#shared/contracts'
-import Button from '~/shared/ui/Button.vue'
-import Dialog from '~/shared/ui/Dialog.vue'
-import Input from '~/shared/ui/Input.vue'
-import Label from '~/shared/ui/Label.vue'
-import Select from '~/shared/ui/Select.vue'
+import SharedText from '~/shared/components/text.vue'
+import type { SchoolClass } from '~/entities/student/model/school-class.model'
+import type { Student } from '~/entities/student/model/student.model'
+import Button from '~/shared/components/Button.vue'
+import Dialog from '~/shared/components/Dialog.vue'
+import Input from '~/shared/components/Input.vue'
+import Label from '~/shared/components/Label.vue'
+import Select from '~/shared/components/Select.vue'
 import { storeToRefs } from 'pinia'
 import { useManageStudentStore } from '~/features/manage-student/stores/manage-student'
 import { errorMessage } from '~/shared/lib/http-error'
@@ -66,7 +68,7 @@ async function submit() {
         <Label :for="`${id}-class`">Class</Label>
         <Select :id="`${id}-class`" v-model="classId" :options="options" placeholder="Select a class" />
       </div>
-      <p v-if="error" role="alert" class="text-sm text-destructive">{{ error }}</p>
+      <SharedText v-if="error" role="alert" tone="error">{{ error }}</SharedText>
       <div class="mt-2 flex justify-end gap-2">
         <Button type="button" variant="outline" :disabled="busy" @click="open = false">Cancel</Button>
         <Button type="submit" :disabled="busy">{{ busy ? 'Saving…' : student ? 'Save changes' : 'Add student' }}</Button>
